@@ -1,0 +1,501 @@
+doc_id,product,review_text,rating,sentiment_label
+D1,Wireless Headphones,After extensive research I chose this Wireless Headphones and I am glad I did. Outstanding value and performance.,5,Positive
+D2,Wireless Earbuds,The Wireless Earbuds broke within the warranty period but the company made the replacement process very difficult.,2,Negative
+D3,Wireless Headphones,This Wireless Headphones is overpriced for what is delivered. You can find better alternatives for significantly less.,2,Negative
+D4,Wireless Headphones,Outstanding audio performance for the price. The built-in microphone picks up voice clearly during calls. Multipoint connection lets me switch between laptop and phone seamlessly. Very impressed.,5,Positive
+D5,Smartwatch,Heart rate readings during exercise are wildly inaccurate. Compared to a chest strap the watch can be off by thirty beats per minute which makes training data useless.,2,Negative
+D6,Wireless Headphones,My family uses this Wireless Headphones constantly and everyone loves it. Highly recommended for all age groups.,5,Positive
+D7,Bluetooth Speaker,Speakerphone quality is excellent for outdoor calls. Microphone picks up voice clearly even in windy conditions. Very useful multi-purpose portable audio device.,5,Positive
+D8,Wireless Charger,The customer service team was very helpful and the Wireless Charger itself is excellent. Great overall experience.,4,Positive
+D9,Action Camera,Very disappointed with this Action Camera. Stopped working after just a few weeks of normal use. Waste of money.,2,Negative
+D10,Wireless Charger,Using this Wireless Charger daily for three months and it still performs like new. Excellent long-term reliability.,4,Positive
+D11,Tablet,The customer service team was very helpful and the Tablet itself is excellent. Great overall experience.,5,Positive
+D12,Gaming Mouse,Using this Gaming Mouse daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D13,Laptop,Webcam quality is embarrassingly poor for video calls. Software installation experience is cluttered with unwanted third-party applications. Build quality does not match premium pricing.,1,Negative
+D14,Bluetooth Speaker,Using this Bluetooth Speaker daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D15,Mechanical Keyboard,Returned this Mechanical Keyboard after one week. Does not perform anywhere near as advertised. False marketing.,1,Negative
+D16,Wireless Headphones,Terrible experience from day one. The left ear cup stopped working after two weeks. Customer support was unhelpful and took ages to respond. Would not recommend to anyone.,1,Negative
+D17,4K Monitor,Returned this 4K Monitor after one week. Does not perform anywhere near as advertised. False marketing.,2,Negative
+D18,Smartwatch,Impressive battery life given the always-on display. Third-party app selection has grown significantly. Customizable watch faces allow complete personalization of the experience.,4,Positive
+D19,Gaming Mouse,Really happy with this Gaming Mouse. Excellent performance and very reliable. Would buy again without hesitation.,5,Positive
+D20,Bluetooth Speaker,Quality control clearly failed with this Bluetooth Speaker. Multiple defects visible from day one of unboxing.,1,Negative
+D21,Mechanical Keyboard,Software only functions on Windows with no macOS or Linux support. Cannot remap keys or adjust lighting from any other operating system. Severely limits the user base.,2,Negative
+D22,4K Monitor,Impressed by the build quality of this 4K Monitor. Feels premium and worth every penny of the price.,4,Positive
+D23,Mechanical Keyboard,Regret buying this Mechanical Keyboard. Performance is mediocre at best and the design has several annoying flaws.,1,Negative
+D24,Laptop,"Perfect Laptop for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D25,Wireless Earbuds,Quality control clearly failed with this Wireless Earbuds. Multiple defects visible from day one of unboxing.,1,Negative
+D26,4K Monitor,The 4K Monitor broke within the warranty period but the company made the replacement process very difficult.,2,Negative
+D27,Bluetooth Speaker,Impressed by the build quality of this Bluetooth Speaker. Feels premium and worth every penny of the price.,5,Positive
+D28,Wireless Charger,This Wireless Charger exceeded all of my expectations. Setup was simple and it works perfectly every single day.,5,Positive
+D29,Wireless Headphones,Premium build quality with a metal headband that feels incredibly sturdy. Sound stage is wide and immersive for music and movies. Quick charge gives two hours of playback in just ten minutes.,4,Positive
+D30,Laptop,This Laptop is overpriced for what is delivered. You can find better alternatives for significantly less.,1,Negative
+D31,Smartphone,This Smartphone solved exactly the problem I needed it to. Works as advertised and packaging was good.,4,Positive
+D32,Wireless Headphones,Exceptional clarity across all frequencies. The companion app allows detailed EQ customization. Wearing these for long study sessions causes zero fatigue. Microphone quality impressed my colleagues on video calls.,4,Positive
+D33,Wireless Charger,Expected much more from this Wireless Charger given the price. Competing products offer far better value.,2,Negative
+D34,Laptop,The customer service team was very helpful and the Laptop itself is excellent. Great overall experience.,4,Positive
+D35,Wireless Charger,Alignment indicators are misleading and the phone often sits off-center without the user realizing resulting in no charging occurring overnight. Frustrating design flaw.,1,Negative
+D36,Smart Home Hub,This Smart Home Hub exceeded all of my expectations. Setup was simple and it works perfectly every single day.,4,Positive
+D37,Gaming Mouse,Wireless version has unacceptable latency spikes during intense gaming moments. The dongle requires a USB-A port which is increasingly rare on modern laptops. Poor planning.,1,Negative
+D38,Mechanical Keyboard,Upgraded to this Mechanical Keyboard from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D39,Mechanical Keyboard,RGB implementation is stunning with per-key lighting that looks vibrant through the PBT keycaps. Companion software offers extensive customization without being overwhelming.,4,Positive
+D40,Mechanical Keyboard,Several keys are noticeably more resistant than others indicating inconsistent spring weights from the manufacturer. Quality control is clearly inadequate for this price tier.,2,Negative
+D41,Smartwatch,This Smartwatch solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D42,Gaming Mouse,Cable braiding is flexible and creates virtually no drag on the mousepad. The scroll wheel has just the right resistance for both fast scrolling and precise document navigation.,4,Positive
+D43,Tablet,Performance handles demanding applications and games without any slowdown. The cooling system keeps the device comfortable to hold during extended gaming sessions.,5,Positive
+D44,Smartphone,Exceptional build quality with a glass back that feels premium. Speaker output is loud and surprisingly clear for a phone. Gaming performance is smooth without any throttling.,5,Positive
+D45,Gaming Mouse,Upgraded to this Gaming Mouse from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D46,Smartphone,Using this Smartphone daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D47,Smartphone,Do not buy this Smartphone. Build quality is terrible and customer support was completely unhelpful.,2,Negative
+D48,Smart Home Hub,After extensive research I chose this Smart Home Hub and I am glad I did. Outstanding value and performance.,4,Positive
+D49,Smart Home Hub,Expected much more from this Smart Home Hub given the price. Competing products offer far better value.,1,Negative
+D50,Laptop,My family uses this Laptop constantly and everyone loves it. Highly recommended for all age groups.,4,Positive
+D51,Action Camera,Footage stabilization is remarkably smooth and makes handheld video look professional. Waterproof housing is robust and has survived surfing and skiing without any issues.,4,Positive
+D52,Wireless Earbuds,Impressed by the build quality of this Wireless Earbuds. Feels premium and worth every penny of the price.,4,Positive
+D53,Bluetooth Speaker,Do not buy this Bluetooth Speaker. Build quality is terrible and customer support was completely unhelpful.,2,Negative
+D54,Laptop,The Laptop broke within the warranty period but the company made the replacement process very difficult.,1,Negative
+D55,Mechanical Keyboard,Do not buy this Mechanical Keyboard. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D56,Mechanical Keyboard,Keycaps develop shine and wear markings within three months of daily use. Legend durability is completely unacceptable for a premium-priced keyboard product.,2,Negative
+D57,Tablet,The Tablet broke within the warranty period but the company made the replacement process very difficult.,2,Negative
+D58,Smartphone,"Perfect Smartphone for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D59,Smart Home Hub,This Smart Home Hub malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D60,Tablet,Productivity features with the optional keyboard case transform this into a capable laptop replacement for travel. Split-screen multitasking works smoothly and reliably.,4,Positive
+D61,Smartphone,Best camera phone in this price range without question. Portrait mode bokeh looks natural and professional. Video stabilization is excellent even while walking.,5,Positive
+D62,Tablet,Do not buy this Tablet. Build quality is terrible and customer support was completely unhelpful.,2,Negative
+D63,Bluetooth Speaker,Bluetooth range is extremely limited compared to the specifications. Connection drops when the phone is more than three meters away in the same room. Completely unreliable.,1,Negative
+D64,Mechanical Keyboard,My family uses this Mechanical Keyboard constantly and everyone loves it. Highly recommended for all age groups.,5,Positive
+D65,Smartphone,After extensive research I chose this Smartphone and I am glad I did. Outstanding value and performance.,4,Positive
+D66,Wireless Headphones,Best headphones I have ever owned. The over-ear padding is soft and comfortable even after six hours of use. Bluetooth range reaches across the entire house without dropout. Highly worth every penny.,4,Positive
+D67,Smartwatch,Impressed by the build quality of this Smartwatch. Feels premium and worth every penny of the price.,4,Positive
+D68,Action Camera,Compression artifacts are visible in dark footage even at the highest bitrate settings. Night performance is essentially unusable which limits the camera severely.,2,Negative
+D69,Wireless Charger,Expected much more from this Wireless Charger given the price. Competing products offer far better value.,2,Negative
+D70,Wireless Headphones,Using this Wireless Headphones daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D71,Smartwatch,Build quality is poor with the screen protector peeling after three weeks. The buckle on the band broke after one month of normal daily use. Feels very cheap overall.,2,Negative
+D72,Action Camera,This Action Camera exceeded all of my expectations. Setup was simple and it works perfectly every single day.,5,Positive
+D73,Wireless Headphones,"Perfect Wireless Headphones for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D74,Gaming Mouse,Really happy with this Gaming Mouse. Great performance and very reliable. Would buy again without hesitation.,4,Positive
+D75,Smartphone,Camera quality looked great in reviews but real-world photos are soft and noisy in anything but perfect lighting. Very disappointing for the asking price.,2,Negative
+D76,Action Camera,Regret buying this Action Camera. Performance is mediocre at best and the design has several annoying flaws.,1,Negative
+D77,4K Monitor,Response time advertised is only achievable with an overdrive setting that introduces visible inverse ghosting artifacts. The sweet spot is actually slower than competitors.,2,Negative
+D78,Wireless Headphones,This Wireless Headphones is overpriced for what is delivered. You can find better alternatives for significantly less.,2,Negative
+D79,Smartwatch,Returned this Smartwatch after one week. Does not perform anywhere near as advertised. False marketing.,1,Negative
+D80,Action Camera,The customer service team was very helpful and the Action Camera itself is excellent. Great overall experience.,4,Positive
+D81,Wireless Headphones,Comfortable memory foam ear cushions make long listening sessions a pleasure. Connection is rock solid with no lag on videos. Battery indicator in the app is very handy.,4,Positive
+D82,Smartwatch,This Smartwatch solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D83,Wireless Headphones,This Wireless Headphones solved exactly the problem I needed it to. Works as advertised and packaging was good.,4,Positive
+D84,Laptop,Battery swells after eight months of ownership which is a known defect. Manufacturer refuses to acknowledge the issue or provide a free replacement. Safety concern at minimum.,2,Negative
+D85,Action Camera,This Action Camera exceeded all of my expectations. Setup was simple and it works perfectly every single day.,5,Positive
+D86,Wireless Headphones,Regret buying this Wireless Headphones. Performance is mediocre at best and the design has several annoying flaws.,1,Negative
+D87,Wireless Earbuds,"Perfect Wireless Earbuds for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D88,Wireless Earbuds,Upgraded to this Wireless Earbuds from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D89,Gaming Mouse,Expected much more from this Gaming Mouse given the price. Competing products offer far better value.,2,Negative
+D90,Gaming Mouse,Very disappointed with this Gaming Mouse. Stopped working after just a few weeks of normal use. Waste of money.,1,Negative
+D91,Smartwatch,Really happy with this Smartwatch. Impressive performance and very reliable. Would buy again without hesitation.,5,Positive
+D92,Gaming Mouse,Returned this Gaming Mouse after one week. Does not perform anywhere near as advertised. False marketing.,1,Negative
+D93,Wireless Headphones,The sound quality is absolutely incredible with deep punchy bass and crisp highs. Noise cancellation blocks out everything. Battery lasted 32 hours on a single charge. Foldable design makes it easy to travel with.,4,Positive
+D94,Action Camera,After extensive research I chose this Action Camera and I am glad I did. Outstanding value and performance.,5,Positive
+D95,Smart Home Hub,This Smart Home Hub is overpriced for what is delivered. You can find better alternatives for significantly less.,2,Negative
+D96,Bluetooth Speaker,The customer service team was very helpful and the Bluetooth Speaker itself is excellent. Great overall experience.,4,Positive
+D97,Wireless Charger,"Perfect Wireless Charger for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D98,Gaming Mouse,Software is intuitive and allows detailed macro programming without any technical knowledge. Profiles switch automatically when launching different games. Very thoughtfully designed.,5,Positive
+D99,Smartwatch,Fitness features motivated me to exercise more consistently. Workout detection is automatic and accurate for all my activities. Heart rate monitoring stays accurate during intense exercise.,4,Positive
+D100,Wireless Earbuds,This Wireless Earbuds exceeded all of my expectations. Setup was simple and it works perfectly every single day.,5,Positive
+D101,Wireless Headphones,Bluetooth keeps disconnecting randomly. The controls on the ear cup are confusing and hard to use by touch. Charging cable is proprietary and easy to lose. Disappointing purchase.,1,Negative
+D102,Smartwatch,Returned this Smartwatch after one week. Does not perform anywhere near as advertised. False marketing.,2,Negative
+D103,Laptop,Upgraded from a five-year-old laptop and the performance difference is remarkable. RAM and storage upgrades are user-accessible which is rare nowadays. Great long-term investment.,4,Positive
+D104,Smartphone,Expected much more from this Smartphone given the price. Competing products offer far better value.,2,Negative
+D105,Mechanical Keyboard,Really happy with this Mechanical Keyboard. Outstanding performance and very reliable. Would buy again without hesitation.,5,Positive
+D106,Smartwatch,This Smartwatch exceeded all of my expectations. Setup was simple and it works perfectly every single day.,4,Positive
+D107,Bluetooth Speaker,The Bluetooth Speaker broke within the warranty period but the company made the replacement process very difficult.,2,Negative
+D108,Action Camera,Upgraded to this Action Camera from an older model and the improvement is night and day. Much better in every way.,4,Positive
+D109,Wireless Charger,Stand angle is perfect for Face ID unlocking and viewing notifications while charging. Very useful for the desk where I want the phone visible but occupied with other work.,5,Positive
+D110,Wireless Headphones,"Perfect Wireless Headphones for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D111,Wireless Earbuds,Sound quality with the default EQ is bassy and boomy with recessed mids. Vocal clarity suffers significantly for podcasts and audiobooks. EQ adjustments only partially help.,1,Negative
+D112,Smart Home Hub,Very disappointed with this Smart Home Hub. Stopped working after just a few weeks of normal use. Waste of money.,1,Negative
+D113,Wireless Earbuds,After extensive research I chose this Wireless Earbuds and I am glad I did. Outstanding value and performance.,4,Positive
+D114,Action Camera,This Action Camera is overpriced for what is delivered. You can find better alternatives for significantly less.,1,Negative
+D115,Smartphone,The software experience is clean and fluid with no unnecessary bloatware. Regular security updates give peace of mind. 5G speeds in my area are blazing fast on this device.,4,Positive
+D116,4K Monitor,Backlight bleed is severe in the lower corners and ruins dark scenes in movies and games. Replacement unit had the same issue suggesting systematic quality control failure.,1,Negative
+D117,Wireless Headphones,Returned this Wireless Headphones after one week. Does not perform anywhere near as advertised. False marketing.,2,Negative
+D118,Smartwatch,Very disappointed with this Smartwatch. Stopped working after just a few weeks of normal use. Waste of money.,1,Negative
+D119,Laptop,Fan noise is constant and very loud even during light tasks like browsing. Throttling kicks in quickly making sustained performance poor for anything demanding.,2,Negative
+D120,Bluetooth Speaker,Expected much more from this Bluetooth Speaker given the price. Competing products offer far better value.,2,Negative
+D121,Bluetooth Speaker,Returned this Bluetooth Speaker after one week. Does not perform anywhere near as advertised. False marketing.,2,Negative
+D122,Smartphone,This Smartphone exceeded all of my expectations. Setup was simple and it works perfectly every single day.,5,Positive
+D123,Laptop,This laptop handled everything from video editing to gaming without any slowdown. The mechanical keyboard feel is satisfying and accurate. Display covers nearly the entire sRGB gamut beautifully.,5,Positive
+D124,Bluetooth Speaker,Volume control buttons stick and require excessive force to operate. The speaker sometimes turns on spontaneously in my bag draining the battery completely before I arrive.,1,Negative
+D125,Gaming Mouse,Software requires mandatory account creation and constant internet connection to maintain settings. Profile data should be stored on the mouse hardware not in the cloud.,1,Negative
+D126,Laptop,Build quality is exceptional with an aluminum chassis that feels robust. Hinge mechanism is smooth and sturdy. Webcam quality is better than most competitors at this price.,5,Positive
+D127,Wireless Headphones,The Wireless Headphones broke within the warranty period but the company made the replacement process very difficult.,1,Negative
+D128,4K Monitor,Refresh rate combined with the response time creates buttery smooth visuals with zero ghosting even in fast-paced competitive games. Huge upgrade from my old display.,5,Positive
+D129,Tablet,Quality control clearly failed with this Tablet. Multiple defects visible from day one of unboxing.,2,Negative
+D130,Laptop,After extensive research I chose this Laptop and I am glad I did. Outstanding value and performance.,5,Positive
+D131,Wireless Charger,Charging speed drops dramatically through even a thin case requiring removal every time. Defeats much of the convenience advantage of wireless charging entirely.,1,Negative
+D132,Wireless Headphones,Sound quality is muddy with exaggerated bass that drowns out the mids. The headband digs into my head after an hour. Connection drops every few minutes even in the same room.,1,Negative
+D133,Wireless Earbuds,Latency is noticeable when watching videos and playing games making audio sync frustrating. Gaming mode in the app reduces but does not eliminate the problem adequately.,1,Negative
+D134,Tablet,Software for this Tablet is terrible and full of bugs. Hardware is also below average. Poor all around.,1,Negative
+D135,Mechanical Keyboard,This Mechanical Keyboard malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,2,Negative
+D136,Smartphone,Software for this Smartphone is terrible and full of bugs. Hardware is also below average. Poor all around.,2,Negative
+D137,Action Camera,Do not buy this Action Camera. Build quality is terrible and customer support was completely unhelpful.,2,Negative
+D138,Laptop,Excellent value for the specifications offered. Handles multitasking with many browser tabs and documents open simultaneously without any lag. Fan is nearly silent during normal tasks.,4,Positive
+D139,Action Camera,Regret buying this Action Camera. Performance is mediocre at best and the design has several annoying flaws.,2,Negative
+D140,Bluetooth Speaker,Regret buying this Bluetooth Speaker. Performance is mediocre at best and the design has several annoying flaws.,1,Negative
+D141,Gaming Mouse,Software for this Gaming Mouse is terrible and full of bugs. Hardware is also below average. Poor all around.,2,Negative
+D142,Laptop,Software for this Laptop is terrible and full of bugs. Hardware is also below average. Poor all around.,2,Negative
+D143,4K Monitor,The customer service team was very helpful and the 4K Monitor itself is excellent. Great overall experience.,4,Positive
+D144,Smartphone,This Smartphone malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,2,Negative
+D145,Wireless Earbuds,Do not buy this Wireless Earbuds. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D146,4K Monitor,"Perfect 4K Monitor for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D147,Wireless Charger,Upgraded to this Wireless Charger from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D148,Bluetooth Speaker,The 360-degree sound dispersion fills the room evenly from any placement position. Rugged design has survived drops on hard floors without any damage. Excellent travel companion.,4,Positive
+D149,Laptop,The customer service team was very helpful and the Laptop itself is excellent. Great overall experience.,5,Positive
+D150,Smart Home Hub,Integration with all major smart home ecosystems works seamlessly. Setup completed in under twenty minutes. Voice response is fast and accurate even with accented speech.,4,Positive
+D151,Wireless Headphones,Returned this Wireless Headphones after one week. Does not perform anywhere near as advertised. False marketing.,2,Negative
+D152,Wireless Earbuds,Impressed by the build quality of this Wireless Earbuds. Feels premium and worth every penny of the price.,4,Positive
+D153,Smartphone,My family uses this Smartphone constantly and everyone loves it. Highly recommended for all age groups.,4,Positive
+D154,Tablet,Do not buy this Tablet. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D155,Smartwatch,My family uses this Smartwatch constantly and everyone loves it. Highly recommended for all age groups.,5,Positive
+D156,Gaming Mouse,Customizable weight system lets me tune the feel to my exact preference. RGB lighting is vibrant and syncs seamlessly with the rest of my setup ecosystem.,4,Positive
+D157,Wireless Charger,Coil produces an audible high-pitched whine during charging that is distracting in quiet environments especially at night. Returned after one week of trying to tolerate it.,2,Negative
+D158,Tablet,Do not buy this Tablet. Build quality is terrible and customer support was completely unhelpful.,2,Negative
+D159,Action Camera,The Action Camera broke within the warranty period but the company made the replacement process very difficult.,2,Negative
+D160,4K Monitor,Panel technology delivers excellent viewing angles with no color shift when viewed from wide angles. Ideal for collaborative work where colleagues view from the side.,4,Positive
+D161,4K Monitor,Regret buying this 4K Monitor. Performance is mediocre at best and the design has several annoying flaws.,1,Negative
+D162,Laptop,Impressed by the build quality of this Laptop. Feels premium and worth every penny of the price.,4,Positive
+D163,Gaming Mouse,Side buttons activate accidentally during normal grip adjustments. Placement is too close together and sensitivity is too high. Creates frustrating unintended inputs constantly.,1,Negative
+D164,Bluetooth Speaker,Do not buy this Bluetooth Speaker. Build quality is terrible and customer support was completely unhelpful.,2,Negative
+D165,4K Monitor,Using this 4K Monitor daily for three months and it still performs like new. Excellent long-term reliability.,4,Positive
+D166,Wireless Earbuds,Do not buy this Wireless Earbuds. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D167,Smartwatch,This Smartwatch malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D168,Bluetooth Speaker,Battery life is exceptional at fourteen hours of continuous playback at moderate volume. Charging via USB-C is convenient. Pairs instantly with all my devices every time.,5,Positive
+D169,Wireless Charger,This Wireless Charger is overpriced for what is delivered. You can find better alternatives for significantly less.,1,Negative
+D170,Smart Home Hub,The Smart Home Hub broke within the warranty period but the company made the replacement process very difficult.,1,Negative
+D171,Smart Home Hub,The customer service team was very helpful and the Smart Home Hub itself is excellent. Great overall experience.,4,Positive
+D172,4K Monitor,Built-in speakers are completely unusable with very high distortion at any volume above whisper quiet. Purely cosmetic inclusion that wastes engineering resources and cost.,1,Negative
+D173,Wireless Earbuds,Upgraded to this Wireless Earbuds from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D174,Smart Home Hub,This Smart Home Hub solved exactly the problem I needed it to. Works as advertised and packaging was good.,4,Positive
+D175,Gaming Mouse,The Gaming Mouse broke within the warranty period but the company made the replacement process very difficult.,2,Negative
+D176,Bluetooth Speaker,Sound quality punches well above its weight for such a compact speaker. Bass is deep and well-defined without distorting. Survived a full day at the beach without any issues.,5,Positive
+D177,Mechanical Keyboard,Wireless performance is lag-free even in gaming scenarios. Battery lasts months between charges with RGB disabled. Reliable 2.4GHz connection gives wired-like responsiveness.,5,Positive
+D178,4K Monitor,This 4K Monitor exceeded all of my expectations. Setup was simple and it works perfectly every single day.,5,Positive
+D179,Bluetooth Speaker,Impressed by the build quality of this Bluetooth Speaker. Feels premium and worth every penny of the price.,5,Positive
+D180,Action Camera,Really happy with this Action Camera. Outstanding performance and very reliable. Would buy again without hesitation.,5,Positive
+D181,4K Monitor,Colors are breathtaking straight out of the box requiring minimal calibration. Panel uniformity is excellent with no noticeable brightness falloff toward the edges.,4,Positive
+D182,Tablet,"Perfect Tablet for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D183,Smartwatch,The touchscreen becomes completely unresponsive when even slightly wet. Practically useless during any water-based exercise despite the claimed water resistance rating.,1,Negative
+D184,Tablet,This Tablet solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D185,Mechanical Keyboard,This Mechanical Keyboard solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D186,Gaming Mouse,Expected much more from this Gaming Mouse given the price. Competing products offer far better value.,2,Negative
+D187,Wireless Headphones,The noise cancellation creates an annoying pressure feeling in my ears. Battery life is nowhere near the advertised 30 hours. Plastic construction feels cheap and creaky under any flex.,2,Negative
+D188,Smartphone,Quality control clearly failed with this Smartphone. Multiple defects visible from day one of unboxing.,1,Negative
+D189,Smartwatch,This Smartwatch solved exactly the problem I needed it to. Works as advertised and packaging was good.,4,Positive
+D190,4K Monitor,Regret buying this 4K Monitor. Performance is mediocre at best and the design has several annoying flaws.,2,Negative
+D191,Tablet,The customer service team was very helpful and the Tablet itself is excellent. Great overall experience.,5,Positive
+D192,Wireless Charger,Impressed by the build quality of this Wireless Charger. Feels premium and worth every penny of the price.,4,Positive
+D193,Action Camera,"Perfect Action Camera for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D194,Action Camera,"Perfect Action Camera for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D195,Wireless Charger,Charges my devices as fast as the wired charger with no noticeable difference in speed. Clean design looks great on the desk and nightstand. Works through most cases.,4,Positive
+D196,Smartwatch,Setup process was simple and completed in minutes. Notification management is excellent with the ability to reply to messages from the watch. Water resistance works perfectly for swimming.,4,Positive
+D197,4K Monitor,Pixel response creates visible motion blur in high-action content even with overdrive enabled. Not suitable for competitive gaming despite the high refresh rate specification.,2,Negative
+D198,Smartwatch,Regret buying this Smartwatch. Performance is mediocre at best and the design has several annoying flaws.,1,Negative
+D199,Tablet,My family uses this Tablet constantly and everyone loves it. Highly recommended for all age groups.,4,Positive
+D200,Wireless Headphones,This Wireless Headphones malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D201,Bluetooth Speaker,Bass is completely absent at anything but the lowest volumes. Sound becomes thin and tinny when the volume is increased. Not suitable for anything but background music quietly.,2,Negative
+D202,Wireless Earbuds,Very disappointed with this Wireless Earbuds. Stopped working after just a few weeks of normal use. Waste of money.,2,Negative
+D203,Wireless Headphones,After extensive research I chose this Wireless Headphones and I am glad I did. Outstanding value and performance.,5,Positive
+D204,Smartphone,Using this Smartphone daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D205,Smartphone,Using this Smartphone daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D206,Smart Home Hub,"Perfect Smart Home Hub for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D207,Wireless Earbuds,The carrying case provides four additional charges. Total battery life of thirty hours is very practical for travel. Quick charge gives one hour of playback in just five minutes.,5,Positive
+D208,4K Monitor,"Perfect 4K Monitor for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D209,Gaming Mouse,Expected much more from this Gaming Mouse given the price. Competing products offer far better value.,2,Negative
+D210,Wireless Headphones,I replaced my old wired headphones and never looked back. Wireless freedom is fantastic. Sound signature is balanced and natural. The carrying case included is a nice bonus.,4,Positive
+D211,Wireless Headphones,"Perfect Wireless Headphones for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D212,Gaming Mouse,After extensive research I chose this Gaming Mouse and I am glad I did. Outstanding value and performance.,5,Positive
+D213,Smartphone,Upgraded to this Smartphone from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D214,4K Monitor,Returned this 4K Monitor after one week. Does not perform anywhere near as advertised. False marketing.,1,Negative
+D215,Tablet,Expected much more from this Tablet given the price. Competing products offer far better value.,2,Negative
+D216,Smart Home Hub,Privacy policy changes allowed data sharing with advertising partners without adequate user notification. Immediately disconnected and returned the device after discovering this.,1,Negative
+D217,Mechanical Keyboard,Stabilizers rattle terribly on every spacebar and modifier key press. This is a basic quality control failure that ruins the otherwise decent typing experience.,2,Negative
+D218,Wireless Headphones,Impressed by the build quality of this Wireless Headphones. Feels premium and worth every penny of the price.,5,Positive
+D219,4K Monitor,Returned this 4K Monitor after one week. Does not perform anywhere near as advertised. False marketing.,2,Negative
+D220,Wireless Headphones,Upgraded to this Wireless Headphones from an older model and the improvement is night and day. Much better in every way.,4,Positive
+D221,Gaming Mouse,Double-clicking defect appeared after only two months of normal use. Left mouse button registers two clicks from a single press making it unusable for precision work.,1,Negative
+D222,Smartphone,Impressed by the build quality of this Smartphone. Feels premium and worth every penny of the price.,4,Positive
+D223,Smartwatch,Software for this Smartwatch is terrible and full of bugs. Hardware is also below average. Poor all around.,1,Negative
+D224,Smartphone,Using this Smartphone daily for three months and it still performs like new. Excellent long-term reliability.,4,Positive
+D225,Smartphone,Impressed by the build quality of this Smartphone. Feels premium and worth every penny of the price.,5,Positive
+D226,Wireless Charger,This Wireless Charger solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D227,Smartphone,"Perfect Smartphone for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D228,Action Camera,Regret buying this Action Camera. Performance is mediocre at best and the design has several annoying flaws.,2,Negative
+D229,Tablet,Really happy with this Tablet. Impressive performance and very reliable. Would buy again without hesitation.,5,Positive
+D230,Action Camera,Touch screen stops responding when hands are slightly wet. Completely defeats the purpose of a waterproof adventure camera. A fundamental design oversight.,1,Negative
+D231,Wireless Charger,The Wireless Charger broke within the warranty period but the company made the replacement process very difficult.,1,Negative
+D232,Action Camera,Overheating stops recording after only eight minutes of 4K footage in warm weather. Completely useless for any extended recording session in outdoor summer conditions.,1,Negative
+D233,Smart Home Hub,Very disappointed with this Smart Home Hub. Stopped working after just a few weeks of normal use. Waste of money.,2,Negative
+D234,4K Monitor,Do not buy this 4K Monitor. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D235,Tablet,The display quality is stunning for media consumption. Colors are accurate and text is perfectly sharp for reading. Perfect for students who need a portable second screen.,5,Positive
+D236,Smart Home Hub,Very disappointed with this Smart Home Hub. Stopped working after just a few weeks of normal use. Waste of money.,1,Negative
+D237,Gaming Mouse,Very disappointed with this Gaming Mouse. Stopped working after just a few weeks of normal use. Waste of money.,2,Negative
+D238,Smart Home Hub,Expected much more from this Smart Home Hub given the price. Competing products offer far better value.,1,Negative
+D239,Wireless Earbuds,Expected much more from this Wireless Earbuds given the price. Competing products offer far better value.,2,Negative
+D240,Gaming Mouse,This Gaming Mouse solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D241,Action Camera,The customer service team was very helpful and the Action Camera itself is excellent. Great overall experience.,5,Positive
+D242,Smartphone,My family uses this Smartphone constantly and everyone loves it. Highly recommended for all age groups.,5,Positive
+D243,Wireless Charger,Very disappointed with this Wireless Charger. Stopped working after just a few weeks of normal use. Waste of money.,1,Negative
+D244,Tablet,Battery swells noticeably after eight months making the device unsafe to continue using. This is an unacceptable failure for a product that is still under warranty.,1,Negative
+D245,Laptop,The keyboard flex is unacceptable on a device at this price point. Touchpad palm rejection is terrible and causes constant cursor jumps while typing. Very frustrating daily use.,1,Negative
+D246,Action Camera,Battery drains completely within ninety minutes of continuous shooting at high resolutions. Competitors offer significantly longer endurance at the same quality settings.,1,Negative
+D247,Wireless Earbuds,This Wireless Earbuds exceeded all of my expectations. Setup was simple and it works perfectly every single day.,4,Positive
+D248,Smart Home Hub,Quality control clearly failed with this Smart Home Hub. Multiple defects visible from day one of unboxing.,1,Negative
+D249,Laptop,RAM is soldered and cannot be upgraded. Eight gigabytes is simply insufficient for modern workloads. Machine slows to a crawl with multiple applications open simultaneously.,2,Negative
+D250,4K Monitor,"Ergonomic stand adjusts easily to the perfect height, tilt, and swivel position. Can also pivot to portrait mode for reading code or long documents very comfortably.",5,Positive
+D251,Action Camera,Lens scratches extremely easily even with careful use. Replacement lenses are expensive and proprietary. The lack of basic lens protection is an inexcusable design flaw.,1,Negative
+D252,Smart Home Hub,The customer service team was very helpful and the Smart Home Hub itself is excellent. Great overall experience.,4,Positive
+D253,Bluetooth Speaker,Using this Bluetooth Speaker daily for three months and it still performs like new. Excellent long-term reliability.,4,Positive
+D254,Tablet,Storage cannot be expanded and the base storage tier fills up with system software leaving very little usable space. Poor planning from the manufacturer for this segment.,2,Negative
+D255,Bluetooth Speaker,My family uses this Bluetooth Speaker constantly and everyone loves it. Highly recommended for all age groups.,5,Positive
+D256,Wireless Earbuds,Ear tips provided do not fit my ears properly causing constant irritation and a poor acoustic seal. Third-party tips do not solve the root problem of the nozzle design.,1,Negative
+D257,Smartphone,Fast charging from zero to full in under an hour is a game changer. The AMOLED display is stunning outdoors in bright sunlight. Face unlock works perfectly even at night.,5,Positive
+D258,Tablet,Returned this Tablet after one week. Does not perform anywhere near as advertised. False marketing.,2,Negative
+D259,Smartphone,Compact size fits perfectly in my pocket unlike the oversized competition. Despite the smaller battery the software optimization gives impressive real-world endurance.,4,Positive
+D260,Tablet,This Tablet solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D261,Smartphone,Upgraded to this Smartphone from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D262,Tablet,This Tablet malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D263,Mechanical Keyboard,Gasket-mount design absorbs typing impact beautifully creating a thocky sound profile that is pleasant rather than harsh. Great for long typing sessions.,5,Positive
+D264,Wireless Earbuds,Using this Wireless Earbuds daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D265,Smartphone,Very disappointed with this Smartphone. Stopped working after just a few weeks of normal use. Waste of money.,1,Negative
+D266,Bluetooth Speaker,This Bluetooth Speaker malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D267,Smart Home Hub,Upgraded to this Smart Home Hub from an older model and the improvement is night and day. Much better in every way.,4,Positive
+D268,Smartphone,This Smartphone malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D269,Wireless Charger,Returned this Wireless Charger after one week. Does not perform anywhere near as advertised. False marketing.,1,Negative
+D270,4K Monitor,Quality control clearly failed with this 4K Monitor. Multiple defects visible from day one of unboxing.,1,Negative
+D271,Bluetooth Speaker,Charging port cover became loose after two weeks making waterproofing claims questionable. Build quality is not appropriate for the advertised outdoor use case.,1,Negative
+D272,Smart Home Hub,Routines and automations are easy to configure through the app. Schedules work reliably every day without manual intervention. Dramatically simplified my home setup.,5,Positive
+D273,Bluetooth Speaker,My family uses this Bluetooth Speaker constantly and everyone loves it. Highly recommended for all age groups.,5,Positive
+D274,Action Camera,"Perfect Action Camera for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D275,Wireless Headphones,Upgraded to this Wireless Headphones from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D276,Smart Home Hub,Upgraded to this Smart Home Hub from an older model and the improvement is night and day. Much better in every way.,4,Positive
+D277,Smart Home Hub,Software update broke all third-party integrations and still has not been resolved after three months. Customer support acknowledges the issue but provides no timeline for a fix.,2,Negative
+D278,4K Monitor,Do not buy this 4K Monitor. Build quality is terrible and customer support was completely unhelpful.,2,Negative
+D279,Gaming Mouse,Feet wear down very quickly on standard mousepads creating a scraping noise and inconsistent glide. Replacement feet are not sold separately by the manufacturer.,2,Negative
+D280,Smartphone,Dropped it from a low height and the screen cracked. Glass durability is terrible for a flagship-priced device. Insurance replacement process was a nightmare.,1,Negative
+D281,Tablet,This Tablet malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,2,Negative
+D282,Gaming Mouse,This Gaming Mouse malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D283,Smartwatch,Do not buy this Smartwatch. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D284,Action Camera,Using this Action Camera daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D285,Mechanical Keyboard,This Mechanical Keyboard malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D286,Wireless Headphones,The Wireless Headphones broke within the warranty period but the company made the replacement process very difficult.,2,Negative
+D287,Wireless Earbuds,Noise cancellation is among the best I have tested at any price. Long haul flights became genuinely comfortable for the first time. Well worth the investment for frequent travelers.,4,Positive
+D288,Laptop,"Perfect Laptop for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D289,Bluetooth Speaker,Great for group gatherings with volume levels that fill a large room. Sound remains clear and balanced at maximum volume without distortion. Very reliable and durable design.,5,Positive
+D290,Wireless Headphones,These headphones transformed my daily commute. Active noise cancellation is on par with much more expensive models. Ear cups rotate flat for easy storage. Pairing process is simple and quick.,4,Positive
+D291,Wireless Charger,The customer service team was very helpful and the Wireless Charger itself is excellent. Great overall experience.,4,Positive
+D292,Smart Home Hub,Connectivity drops to cloud servers several times per week rendering the device completely non-functional. Local processing fallback for basic commands is completely absent.,2,Negative
+D293,Tablet,Regret buying this Tablet. Performance is mediocre at best and the design has several annoying flaws.,2,Negative
+D294,Wireless Headphones,The customer service team was very helpful and the Wireless Headphones itself is excellent. Great overall experience.,5,Positive
+D295,Smart Home Hub,Sound quality for music playback is impressive for a smart speaker. Audio fills a medium-sized room comfortably. The EQ settings provide useful customization options.,5,Positive
+D296,Gaming Mouse,Regret buying this Gaming Mouse. Performance is mediocre at best and the design has several annoying flaws.,1,Negative
+D297,Smartphone,The screen has a noticeable green tint at low brightness levels. Display uniformity is poor with dark blotches visible on grey backgrounds. Quality control seems lacking.,2,Negative
+D298,Action Camera,Returned this Action Camera after one week. Does not perform anywhere near as advertised. False marketing.,2,Negative
+D299,Mechanical Keyboard,Bluetooth connection requires pairing from scratch every single time the keyboard wakes from sleep. This adds a thirty-second delay to every workday start. Completely unacceptable.,1,Negative
+D300,Wireless Earbuds,Using this Wireless Earbuds daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D301,Mechanical Keyboard,"Perfect Mechanical Keyboard for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D302,Smartwatch,This Smartwatch solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D303,Wireless Headphones,Software for this Wireless Headphones is terrible and full of bugs. Hardware is also below average. Poor all around.,2,Negative
+D304,Smartwatch,GPS accuracy is consistently off by hundreds of meters during outdoor runs. This makes the mapping and distance tracking completely useless for serious training.,2,Negative
+D305,Wireless Headphones,Overpriced for what you get. The ear cushions are thin and uncomfortable. Microphone picks up background noise even in quiet rooms. Build quality does not match the price tag.,1,Negative
+D306,Wireless Headphones,This Wireless Headphones is overpriced for what is delivered. You can find better alternatives for significantly less.,1,Negative
+D307,Gaming Mouse,Really happy with this Gaming Mouse. Outstanding performance and very reliable. Would buy again without hesitation.,4,Positive
+D308,4K Monitor,Using this 4K Monitor daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D309,Wireless Headphones,My family uses this Wireless Headphones constantly and everyone loves it. Highly recommended for all age groups.,4,Positive
+D310,4K Monitor,Regret buying this 4K Monitor. Performance is mediocre at best and the design has several annoying flaws.,2,Negative
+D311,Laptop,Using this Laptop daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D312,Wireless Headphones,After extensive research I chose this Wireless Headphones and I am glad I did. Outstanding value and performance.,4,Positive
+D313,Gaming Mouse,Scroll wheel develops grinding noise after a month of regular use. Tactile steps become inconsistent making precise scrolling impossible. Quality control clearly insufficient.,2,Negative
+D314,4K Monitor,Expected much more from this 4K Monitor given the price. Competing products offer far better value.,1,Negative
+D315,Wireless Headphones,Very disappointed with this Wireless Headphones. Stopped working after just a few weeks of normal use. Waste of money.,1,Negative
+D316,4K Monitor,Really happy with this 4K Monitor. Superb performance and very reliable. Would buy again without hesitation.,4,Positive
+D317,Tablet,The software ecosystem provides access to all the apps I need for work and entertainment. Regular updates keep performance smooth and features current.,4,Positive
+D318,Action Camera,Voice control works reliably in loud outdoor environments allowing hands-free operation during activities. Very useful when mounted on a helmet or handlebars for sports.,5,Positive
+D319,Smart Home Hub,Expected much more from this Smart Home Hub given the price. Competing products offer far better value.,1,Negative
+D320,Smart Home Hub,Really happy with this Smart Home Hub. Fantastic performance and very reliable. Would buy again without hesitation.,5,Positive
+D321,Wireless Earbuds,The Wireless Earbuds broke within the warranty period but the company made the replacement process very difficult.,1,Negative
+D322,Tablet,"Perfect Tablet for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D323,Smartphone,Software is riddled with ads in first-party apps which is unacceptable on a premium device. Bloatware cannot be uninstalled and takes up significant storage space.,1,Negative
+D324,Smartwatch,Software updates keep removing features that were advertised at purchase. The subscription required to unlock full health features was not clearly disclosed at sale.,1,Negative
+D325,Wireless Earbuds,Touch controls activate accidentally in my pocket and resume music unexpectedly. Sensitivity adjustment in the app does nothing meaningful. Very frustrating design flaw.,2,Negative
+D326,Action Camera,Battery life improved significantly over the previous generation. Two batteries cover a full day of shooting comfortably. Quick charge restores full capacity in an hour.,5,Positive
+D327,Gaming Mouse,This Gaming Mouse malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D328,Wireless Charger,Temperature stays cool during charging which is reassuring for battery longevity. Status LED is bright enough to see in daylight but dims automatically at night.,4,Positive
+D329,Smartphone,Regret buying this Smartphone. Performance is mediocre at best and the design has several annoying flaws.,1,Negative
+D330,Wireless Earbuds,"Perfect Wireless Earbuds for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D331,4K Monitor,Warranty process required shipping the monitor internationally at customer expense. Process took eight weeks and returned with different but equally significant panel defects.,2,Negative
+D332,Smartphone,This Smartphone is overpriced for what is delivered. You can find better alternatives for significantly less.,2,Negative
+D333,Bluetooth Speaker,Waterproof rating proved legitimate during an accidental submersion in the pool. Speaker floats as well which saved it. Sound quality was not affected at all afterward.,4,Positive
+D334,Wireless Charger,This Wireless Charger exceeded all of my expectations. Setup was simple and it works perfectly every single day.,5,Positive
+D335,Mechanical Keyboard,The customer service team was very helpful and the Mechanical Keyboard itself is excellent. Great overall experience.,5,Positive
+D336,Smart Home Hub,Really happy with this Smart Home Hub. Superb performance and very reliable. Would buy again without hesitation.,4,Positive
+D337,Bluetooth Speaker,After extensive research I chose this Bluetooth Speaker and I am glad I did. Outstanding value and performance.,4,Positive
+D338,Wireless Headphones,"Perfect Wireless Headphones for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",5,Positive
+D339,Bluetooth Speaker,Really happy with this Bluetooth Speaker. Excellent performance and very reliable. Would buy again without hesitation.,5,Positive
+D340,Laptop,My family uses this Laptop constantly and everyone loves it. Highly recommended for all age groups.,4,Positive
+D341,Bluetooth Speaker,This Bluetooth Speaker exceeded all of my expectations. Setup was simple and it works perfectly every single day.,4,Positive
+D342,Wireless Earbuds,One earbud stopped connecting properly after three weeks. The case charging pins are very fragile and misalign easily. Charges inconsistently requiring multiple attempts daily.,2,Negative
+D343,Smartwatch,This Smartwatch exceeded all of my expectations. Setup was simple and it works perfectly every single day.,4,Positive
+D344,Bluetooth Speaker,Expected much more from this Bluetooth Speaker given the price. Competing products offer far better value.,2,Negative
+D345,Mechanical Keyboard,Compact tenkeyless layout saves significant desk space without sacrificing any key I actually use. Build quality justifies the premium price comfortably for enthusiasts.,4,Positive
+D346,Gaming Mouse,This Gaming Mouse solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D347,Action Camera,Returned this Action Camera after one week. Does not perform anywhere near as advertised. False marketing.,1,Negative
+D348,Smart Home Hub,Impressed by the build quality of this Smart Home Hub. Feels premium and worth every penny of the price.,5,Positive
+D349,Smart Home Hub,Expected much more from this Smart Home Hub given the price. Competing products offer far better value.,2,Negative
+D350,Smartphone,The customer service team was very helpful and the Smartphone itself is excellent. Great overall experience.,5,Positive
+D351,Laptop,The display is matte which eliminates reflections in bright environments. Speakers are surprisingly good for a thin laptop. Trackpad is large and responsive with smooth gestures.,5,Positive
+D352,Wireless Charger,My family uses this Wireless Charger constantly and everyone loves it. Highly recommended for all age groups.,5,Positive
+D353,Smart Home Hub,Really happy with this Smart Home Hub. Brilliant performance and very reliable. Would buy again without hesitation.,5,Positive
+D354,Smartwatch,Very disappointed with this Smartwatch. Stopped working after just a few weeks of normal use. Waste of money.,2,Negative
+D355,Wireless Earbuds,Expected much more from this Wireless Earbuds given the price. Competing products offer far better value.,1,Negative
+D356,Smart Home Hub,Do not buy this Smart Home Hub. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D357,Action Camera,Image quality in bright outdoor conditions is stunning with vivid colors and sharp detail. Slow motion modes produce beautiful cinematic results. Perfect adventure companion.,4,Positive
+D358,Wireless Charger,This Wireless Charger malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D359,Mechanical Keyboard,This Mechanical Keyboard is overpriced for what is delivered. You can find better alternatives for significantly less.,2,Negative
+D360,Wireless Charger,Do not buy this Wireless Charger. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D361,Wireless Earbuds,Really happy with this Wireless Earbuds. Superb performance and very reliable. Would buy again without hesitation.,5,Positive
+D362,Laptop,Using this Laptop daily for three months and it still performs like new. Excellent long-term reliability.,4,Positive
+D363,Gaming Mouse,Impressed by the build quality of this Gaming Mouse. Feels premium and worth every penny of the price.,4,Positive
+D364,Wireless Earbuds,The customer service team was very helpful and the Wireless Earbuds itself is excellent. Great overall experience.,5,Positive
+D365,Smartphone,Switched from a competing brand and this phone blows it away. Battery easily lasts two full days on a single charge. The fingerprint sensor is lightning fast and accurate.,4,Positive
+D366,Smart Home Hub,This Smart Home Hub exceeded all of my expectations. Setup was simple and it works perfectly every single day.,5,Positive
+D367,4K Monitor,The customer service team was very helpful and the 4K Monitor itself is excellent. Great overall experience.,5,Positive
+D368,Mechanical Keyboard,This Mechanical Keyboard solved exactly the problem I needed it to. Works as advertised and packaging was good.,4,Positive
+D369,Bluetooth Speaker,The customer service team was very helpful and the Bluetooth Speaker itself is excellent. Great overall experience.,4,Positive
+D370,Mechanical Keyboard,Coil whine from the PCB is audible in quiet environments and cannot be resolved through software updates. Known issue that the manufacturer refuses to acknowledge or fix.,1,Negative
+D371,Smartphone,Upgraded to this Smartphone from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D372,Wireless Charger,Multiple coil design means I never need to precisely position my phone. Charging starts reliably every time regardless of orientation. Very convenient and user-friendly.,4,Positive
+D373,Action Camera,This Action Camera solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D374,Action Camera,This Action Camera malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,2,Negative
+D375,Smartphone,Battery life is atrocious. I need to charge twice a day with normal use. The bundled charger is absurdly slow for a phone in this price range.,2,Negative
+D376,Smartwatch,Stylish design that looks appropriate in both casual and professional settings. Always-on display is clear even in direct sunlight. Navigation with built-in GPS is reliable and accurate.,5,Positive
+D377,Smartphone,The camera system is simply phenomenal. Night mode captures stunning detail in low light. Processor handles everything thrown at it without breaking a sweat. Display is gorgeous with vibrant colors.,4,Positive
+D378,Smartphone,The phone throttles heavily under sustained load making gaming frustrating. Gets warm even during basic browsing. Software updates introduced bugs that were not present before.,1,Negative
+D379,Smart Home Hub,This Smart Home Hub solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D380,4K Monitor,This 4K Monitor is overpriced for what is delivered. You can find better alternatives for significantly less.,2,Negative
+D381,Bluetooth Speaker,"Perfect Bluetooth Speaker for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D382,Smartphone,Do not buy this Smartphone. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D383,Smart Home Hub,This Smart Home Hub malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,2,Negative
+D384,Wireless Earbuds,Using this Wireless Earbuds daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D385,Tablet,Software support cycle is only two years which is very short for a device at this price point. The operating system version it ships with is already behind current standards.,2,Negative
+D386,Tablet,Really happy with this Tablet. Brilliant performance and very reliable. Would buy again without hesitation.,4,Positive
+D387,Mechanical Keyboard,Using this Mechanical Keyboard daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D388,Smart Home Hub,Quality control clearly failed with this Smart Home Hub. Multiple defects visible from day one of unboxing.,1,Negative
+D389,Tablet,Camera produces unusable results in any challenging lighting condition. Front-facing camera is especially poor making video calls look unprofessional. Clearly not a priority.,2,Negative
+D390,Gaming Mouse,This Gaming Mouse solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D391,Smartphone,Do not buy this Smartphone. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D392,Smartwatch,Battery lasts barely a day and a half which means charging every night without fail. Competing products at this price offer five to seven days easily. Very disappointing.,1,Negative
+D393,Bluetooth Speaker,Very disappointed with this Bluetooth Speaker. Stopped working after just a few weeks of normal use. Waste of money.,2,Negative
+D394,Smartphone,Software for this Smartphone is terrible and full of bugs. Hardware is also below average. Poor all around.,2,Negative
+D395,Laptop,This Laptop solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D396,Wireless Charger,Upgraded to this Wireless Charger from an older model and the improvement is night and day. Much better in every way.,4,Positive
+D397,Smartwatch,The Smartwatch broke within the warranty period but the company made the replacement process very difficult.,1,Negative
+D398,Wireless Charger,Surface gets uncomfortably warm during extended charging sessions raising concerns about device battery health over time. Temperature management is clearly inadequate.,2,Negative
+D399,Gaming Mouse,This Gaming Mouse solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D400,Action Camera,This Action Camera malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,2,Negative
+D401,Mechanical Keyboard,The typing experience on these switches is deeply satisfying and accurate. Build quality with the aluminum top plate feels genuinely premium and completely flex-free.,5,Positive
+D402,Action Camera,Modular accessory ecosystem is extensive and well-made. Compatible with countless mounting solutions. The media module with screen is very helpful for framing shots.,4,Positive
+D403,Smartwatch,Health tracking features are comprehensive and accurate compared to my medical-grade devices. Sleep analysis is detailed and actionable. Battery comfortably lasts five days on a charge.,5,Positive
+D404,Smart Home Hub,Privacy controls are genuinely robust with hardware microphone mute and transparent activity logging. Trust in the product was earned through responsible data practices.,5,Positive
+D405,Gaming Mouse,My family uses this Gaming Mouse constantly and everyone loves it. Highly recommended for all age groups.,5,Positive
+D406,Mechanical Keyboard,Do not buy this Mechanical Keyboard. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D407,4K Monitor,HDR implementation is genuinely impressive with local dimming zones that create deep blacks and bright highlights simultaneously. Movie watching is a cinematic experience.,4,Positive
+D408,Wireless Headphones,This Wireless Headphones malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D409,Smart Home Hub,Using this Smart Home Hub daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D410,Tablet,Performance stutters and lags during basic tasks which is inexcusable for a device at this price. App loading times are painfully slow compared to competing products.,2,Negative
+D411,Tablet,The display brightness is insufficient for outdoor use even on the maximum setting. Colors look washed out and dull in any lit environment compared to the competition.,1,Negative
+D412,Smartwatch,Upgraded to this Smartwatch from an older model and the improvement is night and day. Much better in every way.,4,Positive
+D413,Tablet,Camera quality is surprisingly excellent for a tablet. Video calls look professional and clear. Battery lasts an entire day of heavy use including streaming and browsing.,5,Positive
+D414,Tablet,Using this Tablet daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D415,Bluetooth Speaker,The pairing process requires resetting every single time I switch between devices. There is no multipoint connection support. Very inconvenient workflow for basic daily use.,2,Negative
+D416,Laptop,Perfect machine for university and work. Boots in seconds and the battery lasts a full day of lectures and studying. Thin and light enough to carry everywhere comfortably.,4,Positive
+D417,Smartwatch,This Smartwatch exceeded all of my expectations. Setup was simple and it works perfectly every single day.,5,Positive
+D418,Mechanical Keyboard,Do not buy this Mechanical Keyboard. Build quality is terrible and customer support was completely unhelpful.,2,Negative
+D419,Wireless Earbuds,This Wireless Earbuds solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D420,Bluetooth Speaker,My family uses this Bluetooth Speaker constantly and everyone loves it. Highly recommended for all age groups.,4,Positive
+D421,Gaming Mouse,Build quality feels premium with no creaking or flex in the shell. Side buttons are perfectly positioned for thumb access without accidental activation during gaming.,4,Positive
+D422,Wireless Earbuds,Regret buying this Wireless Earbuds. Performance is mediocre at best and the design has several annoying flaws.,2,Negative
+D423,Smartwatch,Using this Smartwatch daily for three months and it still performs like new. Excellent long-term reliability.,4,Positive
+D424,Smart Home Hub,Software for this Smart Home Hub is terrible and full of bugs. Hardware is also below average. Poor all around.,2,Negative
+D425,Wireless Charger,Upgraded to this Wireless Charger from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D426,Action Camera,Regret buying this Action Camera. Performance is mediocre at best and the design has several annoying flaws.,1,Negative
+D427,Wireless Earbuds,These earbuds replaced my over-ear headphones for almost everything. Spatial audio creates an immersive listening experience for music and movies alike. Truly impressive technology.,5,Positive
+D428,4K Monitor,This 4K Monitor exceeded all of my expectations. Setup was simple and it works perfectly every single day.,4,Positive
+D429,Smart Home Hub,Expected much more from this Smart Home Hub given the price. Competing products offer far better value.,1,Negative
+D430,Smart Home Hub,My family uses this Smart Home Hub constantly and everyone loves it. Highly recommended for all age groups.,4,Positive
+D431,4K Monitor,Really happy with this 4K Monitor. Outstanding performance and very reliable. Would buy again without hesitation.,5,Positive
+D432,Smartphone,This Smartphone malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,2,Negative
+D433,Bluetooth Speaker,The customer service team was very helpful and the Bluetooth Speaker itself is excellent. Great overall experience.,5,Positive
+D434,Tablet,This Tablet exceeded all of my expectations. Setup was simple and it works perfectly every single day.,4,Positive
+D435,Smart Home Hub,Impressed by the build quality of this Smart Home Hub. Feels premium and worth every penny of the price.,5,Positive
+D436,Wireless Earbuds,Fit is secure and comfortable even during intense workouts. Sound isolation is excellent without active noise cancellation enabled. Transparency mode sounds completely natural.,5,Positive
+D437,Mechanical Keyboard,Quality control clearly failed with this Mechanical Keyboard. Multiple defects visible from day one of unboxing.,1,Negative
+D438,4K Monitor,Do not buy this 4K Monitor. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D439,Laptop,Returned this Laptop after one week. Does not perform anywhere near as advertised. False marketing.,1,Negative
+D440,4K Monitor,Upgraded to this 4K Monitor from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D441,Mechanical Keyboard,Expected much more from this Mechanical Keyboard given the price. Competing products offer far better value.,1,Negative
+D442,Bluetooth Speaker,This Bluetooth Speaker is overpriced for what is delivered. You can find better alternatives for significantly less.,2,Negative
+D443,Smartwatch,Regret buying this Smartwatch. Performance is mediocre at best and the design has several annoying flaws.,2,Negative
+D444,Wireless Headphones,After extensive research I chose this Wireless Headphones and I am glad I did. Outstanding value and performance.,5,Positive
+D445,Smartwatch,Returned this Smartwatch after one week. Does not perform anywhere near as advertised. False marketing.,1,Negative
+D446,Smartphone,"Perfect Smartphone for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D447,4K Monitor,Very disappointed with this 4K Monitor. Stopped working after just a few weeks of normal use. Waste of money.,2,Negative
+D448,Tablet,This Tablet exceeded all of my expectations. Setup was simple and it works perfectly every single day.,4,Positive
+D449,Wireless Charger,"Perfect Wireless Charger for everyday use. Comfortable, reliable, and great value. No complaints whatsoever.",4,Positive
+D450,4K Monitor,The customer service team was very helpful and the 4K Monitor itself is excellent. Great overall experience.,4,Positive
+D451,Mechanical Keyboard,The Mechanical Keyboard broke within the warranty period but the company made the replacement process very difficult.,1,Negative
+D452,Wireless Earbuds,Touch controls are intuitive and customizable through the companion app. Call quality is outstanding with effective wind noise reduction during outdoor calls. Very polished product.,4,Positive
+D453,4K Monitor,This 4K Monitor solved exactly the problem I needed it to. Works as advertised and packaging was good.,4,Positive
+D454,Tablet,After extensive research I chose this Tablet and I am glad I did. Outstanding value and performance.,4,Positive
+D455,Laptop,Impressed by the build quality of this Laptop. Feels premium and worth every penny of the price.,5,Positive
+D456,Tablet,Expected much more from this Tablet given the price. Competing products offer far better value.,2,Negative
+D457,4K Monitor,Software for this 4K Monitor is terrible and full of bugs. Hardware is also below average. Poor all around.,2,Negative
+D458,Action Camera,Do not buy this Action Camera. Build quality is terrible and customer support was completely unhelpful.,1,Negative
+D459,Bluetooth Speaker,This Bluetooth Speaker malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D460,Wireless Headphones,The clamping force is way too strong and causes headaches during long sessions. Sound leaks significantly at moderate volumes. App crashes every time I try to update the firmware.,1,Negative
+D461,Wireless Earbuds,My family uses this Wireless Earbuds constantly and everyone loves it. Highly recommended for all age groups.,5,Positive
+D462,Gaming Mouse,Upgraded to this Gaming Mouse from an older model and the improvement is night and day. Much better in every way.,4,Positive
+D463,4K Monitor,Stand is cheaply made and wobbles noticeably when typing nearby. The height adjustment range is insufficient for standing desk use requiring an additional arm purchase.,1,Negative
+D464,Wireless Earbuds,Active noise cancellation introduces audible hiss and pressure artifacts that are more distracting than external noise in quiet environments. Makes them unusable for focus work.,2,Negative
+D465,Smart Home Hub,My family uses this Smart Home Hub constantly and everyone loves it. Highly recommended for all age groups.,4,Positive
+D466,Mechanical Keyboard,Hot-swap sockets make switch changes effortless without soldering knowledge. Already swapped to three different switch types to experiment with feels and sounds.,5,Positive
+D467,Bluetooth Speaker,Sound quality degraded noticeably after only a few months of normal use. High frequencies disappeared completely. Customer support refused to honor the warranty.,1,Negative
+D468,4K Monitor,"USB-C hub functionality eliminates cable clutter completely. Single cable handles power delivery, video, and data simultaneously. Desk setup looks clean and professional.",4,Positive
+D469,Smartwatch,Expected much more from this Smartwatch given the price. Competing products offer far better value.,2,Negative
+D470,Action Camera,Impressed by the build quality of this Action Camera. Feels premium and worth every penny of the price.,5,Positive
+D471,Bluetooth Speaker,This Bluetooth Speaker solved exactly the problem I needed it to. Works as advertised and packaging was good.,5,Positive
+D472,Gaming Mouse,Ergonomic shape fits my hand perfectly after a full day of gaming with no fatigue. Build quality is robust and all buttons have a satisfying tactile click response.,4,Positive
+D473,Wireless Earbuds,The customer service team was very helpful and the Wireless Earbuds itself is excellent. Great overall experience.,4,Positive
+D474,Wireless Headphones,Regret buying this Wireless Headphones. Performance is mediocre at best and the design has several annoying flaws.,1,Negative
+D475,Wireless Charger,Software for this Wireless Charger is terrible and full of bugs. Hardware is also below average. Poor all around.,1,Negative
+D476,Wireless Headphones,The Wireless Headphones broke within the warranty period but the company made the replacement process very difficult.,1,Negative
+D477,Tablet,Excellent value compared to competing premium tablets. Build quality is solid with metal chassis. Speaker output is clear and loud enough for group video watching.,5,Positive
+D478,Action Camera,My family uses this Action Camera constantly and everyone loves it. Highly recommended for all age groups.,5,Positive
+D479,Smartphone,Using this Smartphone daily for three months and it still performs like new. Excellent long-term reliability.,4,Positive
+D480,Gaming Mouse,Impressed by the build quality of this Gaming Mouse. Feels premium and worth every penny of the price.,4,Positive
+D481,Smart Home Hub,Microphone sensitivity requires shouting commands from across the room. Placed the device in the optimal location and still experience consistent recognition failures.,1,Negative
+D482,Gaming Mouse,Do not buy this Gaming Mouse. Build quality is terrible and customer support was completely unhelpful.,2,Negative
+D483,Gaming Mouse,Using this Gaming Mouse daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D484,Laptop,Thermal management keeps the laptop cool even during demanding tasks. Fast wireless connectivity maintains stable speeds across the house. USB-C charging is very convenient.,5,Positive
+D485,Smartwatch,This Smartwatch exceeded all of my expectations. Setup was simple and it works perfectly every single day.,5,Positive
+D486,Mechanical Keyboard,This Mechanical Keyboard malfunctioned and nearly caused damage to other equipment. Safety concern that needs addressing.,1,Negative
+D487,Action Camera,Very disappointed with this Action Camera. Stopped working after just a few weeks of normal use. Waste of money.,1,Negative
+D488,Gaming Mouse,Software for this Gaming Mouse is terrible and full of bugs. Hardware is also below average. Poor all around.,1,Negative
+D489,Mechanical Keyboard,Really happy with this Mechanical Keyboard. Reliable performance and very reliable. Would buy again without hesitation.,5,Positive
+D490,Bluetooth Speaker,The customer service team was very helpful and the Bluetooth Speaker itself is excellent. Great overall experience.,5,Positive
+D491,Wireless Charger,Using this Wireless Charger daily for three months and it still performs like new. Excellent long-term reliability.,5,Positive
+D492,Smartwatch,The ECG feature has already alerted me to an irregular reading which prompted a useful doctor visit. Blood oxygen monitoring is consistent. A genuinely useful health device.,4,Positive
+D493,Wireless Charger,Expected much more from this Wireless Charger given the price. Competing products offer far better value.,2,Negative
+D494,Gaming Mouse,The Gaming Mouse broke within the warranty period but the company made the replacement process very difficult.,1,Negative
+D495,Wireless Earbuds,My family uses this Wireless Earbuds constantly and everyone loves it. Highly recommended for all age groups.,4,Positive
+D496,Gaming Mouse,Sensor accuracy is exceptional even at the highest DPI settings. Click latency is imperceptibly low which gives a genuine competitive edge in fast-paced games.,5,Positive
+D497,Tablet,Software for this Tablet is terrible and full of bugs. Hardware is also below average. Poor all around.,2,Negative
+D498,Laptop,Display has terrible viewing angles. Colors shift dramatically when viewed from any angle other than directly ahead. Brightness is insufficient for outdoor use even at maximum.,1,Negative
+D499,Smartphone,Upgraded to this Smartphone from an older model and the improvement is night and day. Much better in every way.,5,Positive
+D500,Wireless Earbuds,Ear tip selection included caters to different ear sizes which solved the fit issue I have with most earbuds. Secure fit means they never fall out during any physical activity.,4,Positive
